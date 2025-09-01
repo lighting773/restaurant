@@ -13,10 +13,10 @@
             $desayunos = intval($_POST['desayunos']);
             $almuerzos = intval($_POST['almuerzos']);
             
-            $precio_desayuno = 4.50;
-            $precio_almuerzo = 6.80;
-            $costo_desayuno = 1.85;
-            $costo_almuerzo = 3.80;
+            $precio_desayuno = 4500;
+            $precio_almuerzo = 6800;
+            $costo_desayuno = 1850;
+            $costo_almuerzo = 3800;
             
             $venta_total = ($desayunos * $precio_desayuno) + ($almuerzos * $precio_almuerzo);
             $costo_total = ($desayunos * $costo_desayuno) + ($almuerzos * $costo_almuerzo);
@@ -43,4 +43,5 @@
         </form>
     </div>
 </body>
+
 </html>
