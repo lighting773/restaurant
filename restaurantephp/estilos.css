@@ -79,12 +79,13 @@
         }
 
         .reinvestir {
-            color: red;
+            color: green;
             font-weight: bold;
         }
 
         .no-invertir {
-            color: green;
+            color: red;
             font-weight: bold;
         }
+
   
